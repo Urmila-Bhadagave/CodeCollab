@@ -1,0 +1,183 @@
+/* ─── PRESENCE PANEL ─────────────────────────────────────────────── */
+.presence-panel {
+  padding: 14px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.presence-panel h4 {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.presence-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  background: white;
+  border: 1px solid #f1f5f9;
+}
+
+.presence-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #7c3aed);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.presence-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.presence-email {
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.presence-email em {
+  color: #6b7280;
+  font-style: normal;
+  font-size: 11px;
+}
+
+.presence-role {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 20px;
+  font-weight: 600;
+  width: fit-content;
+}
+.presence-role.OWNER  { background: #fef3c7; color: #92400e; }
+.presence-role.EDITOR { background: #dbeafe; color: #1e40af; }
+.presence-role.VIEWER { background: #f3f4f6; color: #6b7280; }
+
+.presence-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.presence-dot.online  { background: #22c55e; }
+.presence-dot.offline { background: #d1d5db; }
+.presence-dot.idle    { background: #f59e0b; }
+
+
+/* ─── COMMENT SIDEBAR ────────────────────────────────────────────── */
+.comment-sidebar {
+  padding: 14px;
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comment-sidebar h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.no-comments {
+  font-size: 12px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.comment-item {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-left: 3px solid #6366f1;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.comment-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.comment-line {
+  font-size: 11px;
+  background: #eef2ff;
+  color: #6366f1;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.comment-author {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.comment-text {
+  margin: 0;
+  font-size: 12px;
+  color: #374151;
+  line-height: 1.5;
+}
+
+.comment-add {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.comment-line-input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-size: 13px;
+  outline: none;
+  width: 80px;
+}
+
+.comment-text-input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-size: 13px;
+  resize: none;
+  font-family: inherit;
+  outline: none;
+}
+
+.comment-add-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}

@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/codecollab
+    username: postgres
+    password: admin123
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+websocket:
+    message-size-limit: 128KB
+    send-buffer-size-limit: 512KB
+
+server:
+  port: 8081
+
+  # CORS for frontend
+  allowed-origins: http://localhost:5173
